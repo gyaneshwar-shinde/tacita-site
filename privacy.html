@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tacita privacy policy</title>
+<meta name="description" content="What the Tacita relay keeps, what it can see, and what it cannot.">
+<meta property="og:title" content="Tacita privacy policy">
+<meta property="og:description" content="What the Tacita relay keeps, what it can see, and what it cannot.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0B0B0E" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F5F4F1" media="(prefers-color-scheme: light)">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="index.html"><img src="img/mark.png" width="32" height="32" alt="">Tacita</a>
+<nav aria-label="Main"><a href="index.html#features" class="wide">Features</a><a href="index.html#seen" class="wide">What we see</a><a href="index.html#encryption" class="wide">Encryption</a><a href="index.html#developers">Developers</a><a href="support.html">Support</a></nav>
+</div>
+</header>
+<main id="main">
+<article class="text">
+<h1>Privacy policy</h1>
+<p class="dated">Last changed: 19 December 2026.</p>
+<h2>The short version</h2>
+<p>Tacita is a messenger with no phone number, no email address and no name. Your messages are encrypted on your iPhone and can be read only by the people you send them to. We run one server, called the relay, that passes the encrypted messages along. It cannot read them.</p>
+<p>We can see less than most services, but not nothing. This page lists what the relay keeps, what it can see, and what we cannot see at all.</p>
+<h2>Who we are</h2>
+<p>Tacita is made and run by Sentinellabstech. In this text "we" means them.</p>
+<p>Contact: <a href="mailto:sentinellabstech@gmail.com">sentinellabstech@gmail.com</a></p>
+<h2>What stays on your iPhone</h2>
+<ul>
+<li>Your private keys, your chats, your contacts and the names you give them.</li>
+<li>Photos, documents, voice messages, letters and places that were sent to you.</li>
+<li>Your Tacita passcode, if you set one. It is never stored anywhere, not even on your iPhone: only a key made from it is.</li>
+<li>The picture of your face on the lock screen, if you scanned one. It never leaves this iPhone.</li>
+</ul>
+<p>These are saved encrypted and open only after Face ID, and after your Tacita passcode as well if you set one. Face ID itself is done by your iPhone: Tacita never receives your face data from it.</p>
+<h2>What the relay keeps</h2>
+<ul>
+<li>Your Tacita ID: eight letters and digits it gave you when you signed up.</li>
+<li>Your public keys. They are public by design; they let other people write to you.</li>
+<li>Messages on their way to you, encrypted, until your iPhone confirms it has them or for 30 days, whichever comes first.</li>
+<li>One encrypted copy of your contact list, so that your recovery phrase can bring your contacts back. Only your recovery phrase can open it. You can turn it off in Settings, which erases it.</li>
+<li>While notifications are on, the address Apple gave this iPhone for notifications.</li>
+<li>A report, if you send one. See "Reports" below.</li>
+</ul>
+<h2>What the relay can see</h2>
+<ul>
+<li>Which ID sends to which ID, and when.</li>
+<li>How large each message is, rounded up.</li>
+<li>The network address (IP address) your iPhone connects from. The relay uses it to limit how often one address may sign up or log in. The relay itself does not write it to its database.</li>
+</ul>
+<p>So we could work out who talks to whom and when, though not what is said. We do not look, and we do not build profiles, but you should know that it is possible.</p>
+<h2>What we cannot see</h2>
+<ul>
+<li>What you write, send, say or show in a call.</li>
+<li>Your contacts' names, your chats, your photos, your documents or your location.</li>
+<li>Who you are. We never ask for a name, a phone number or an email address.</li>
+</ul>
+<h2>Calls</h2>
+<p>A call travels directly between the two iPhones, encrypted. Because it is direct, the person you call can learn the network address of your iPhone, and you can learn theirs. Call only people you would let know that.</p>
+<h2>Where you are</h2>
+<p>Tacita reads this iPhone's location only when a contact asks where you are and you agree with Face ID. It is sent once, encrypted, to that contact only. The relay cannot read it. The map is drawn by Apple Maps, so Apple receives a request for the map of that area under its own privacy policy.</p>
+<h2>Notifications</h2>
+<p>When a message is waiting and your iPhone is not connected, the relay asks Apple to show "New message" on it. Apple is given the notification address and nothing else: not the sender, not the text, not your Tacita ID. Apple learns that this iPhone got a Tacita notification, and when.</p>
+<h2>Reports</h2>
+<p>You can report someone. A report tells us their ID, your ID, the reason you chose and any note you add. If you leave the switch on, it also includes the words of the last few messages they sent you, and we can read those. This is the only time anything from a chat leaves your iPhone in a form we can read, and only because you chose to send it.</p>
+<p>We keep a report until we have dealt with it, and for 90 days at most. If you delete your account, your ID is removed from the reports you sent.</p>
+<h2>What we do not do</h2>
+<ul>
+<li>No advertising.</li>
+<li>No analytics or tracking software in the app.</li>
+<li>We do not sell or rent anything we hold, and we do not share it for advertising.</li>
+</ul>
+<h2>Who else is involved</h2>
+<ul>
+<li>Apple, for notifications and for maps, as described above.</li>
+<li>Fly.io, the company whose computers the relay runs on, in Singapore. It can see network traffic to the relay, which is encrypted, and may keep its own technical logs under its own terms.</li>
+</ul>
+<h2>If the law asks</h2>
+<p>If a court or an authority lawfully requires it, we can hand over only what the relay holds, which is listed above. We cannot hand over what you wrote, because we do not have it and cannot read it.</p>
+<h2>Deleting your account</h2>
+<p>Settings, then "Delete my account", erases your ID, your public keys, the messages waiting for you, your contact list copy and your notification address from the relay, and everything Tacita saved on your iPhone. It happens at once and cannot be undone.</p>
+<p>Messages you already sent stay with the people you sent them to. One that is still on its way is delivered, or deleted from the relay after 30 days.</p>
+<h2>Age</h2>
+<p>Tacita is for adults. You must be 18 or older to use it.</p>
+<h2>Complaints</h2>
+<p>Write to <a href="mailto:sentinellabstech@gmail.com">sentinellabstech@gmail.com</a> and we will confirm that we received your complaint within 24 hours and answer it within 15 days.</p>
+<h2>Changes</h2>
+<p>If this text changes, the new one ships with an update of the app, with a new date at the top.</p>
+</article>
+</main>
+<footer>
+<div class="wrap foot">
+<div class="foot-name">
+<a class="brand" href="index.html"><img src="img/mark.png" width="32" height="32" alt="">Tacita</a>
+<p>Secure Communication</p>
+</div>
+<nav aria-label="Footer">
+<a href="index.html#features">Features</a>
+<a href="index.html#seen">What we see</a>
+<a href="index.html#encryption">Encryption</a>
+<a href="index.html#developers">Developers</a>
+<a href="support.html">Support</a>
+<a href="privacy.html">Privacy policy</a>
+<a href="terms.html">Terms of use</a>
+</nav>
+<p class="fine">Sentinellabstech makes and runs Tacita. Write to <a href="mailto:sentinellabstech@gmail.com">sentinellabstech@gmail.com</a>.
+These pages run no scripts and load nothing from other sites.</p>
+</div>
+</footer>
+</body>
+</html>
